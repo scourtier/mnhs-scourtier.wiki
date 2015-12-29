@@ -69,10 +69,11 @@ This is getting long, so here is...
 - MNHS likes to change its models, so a way to transition between models is required
 - There exists a mathematical framework for crafting these models intelligently
 - Going forward, the institution will need people with the skill set required to manage the (modest) infrastructure I intend to build. If expert decision makers routinely face scenarios where observational data is needed, but is not readily acquired due to having been lost, corrupted, dispersed, or ignored---or even from not having personnel with the expertise required to access it---then the value of their expert decision making is greatly reduced relative to the value of a non-expert with access.
-- reproducible research
+- [reproducible research](https://en.wikipedia.org/wiki/Reproducibility#Reproducible_research)
   + A major problem with the use of software like Excel is that it facilitates the creation of un- (or at least poorly-) documented models and encourages users to make undocumented changes. If analysis is carried out using programming or query languages, then code can be audited if there is ever suspicion of error. It can also provide direction for new individuals taking up the work.
+  + The value of analyses carried out by consultants is compromised if their methods aren't well documented and adaptable.
   + Reproducible research is a critical part of any transparency initiative.
 - TODO point about revision control being useless unless contextualized
 - TODO open source software is an obvious win for cultural institutions
 - TODO insert an example of poor modeling choice necessarily leading to useless database
-- sustainability system requires better data strategy 
+
